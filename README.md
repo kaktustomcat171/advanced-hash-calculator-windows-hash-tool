@@ -1,0 +1,1 @@
+# advanced-hash-calculator-windows-hash-tool
